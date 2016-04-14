@@ -9,3 +9,7 @@
 
 ###Global#
 - [[Global Rules|Global-rules]]
+
+
+###Comments#
+- [[Comment Kill Switch |Comment-Kill-Switch]]
