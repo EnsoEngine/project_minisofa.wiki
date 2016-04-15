@@ -1,5 +1,12 @@
 Welcome to the project_minisofa wiki!
 
+##Global CSS#
+-  [[Global CSS  -  GS1  -  Floats|Global-CSS-----GS1-----Floats]]  
+-  [[Global CSS  -  GS2  -  Background Colors|Global-CSS-----GS2-----Background-Colors]] 
+-  [[Global CSS  -  GS3  -  Basic Text Colors|Global-CSS-----GS3-----Basic-Text-Colors]] 
+-  [[Global CSS  -  GS4  -  Pulse|Global-CSS-GS4-Pulse]] 				
+-  [[Global CSS  -  GS5  -  Stripe Colors|Global-CSS-GS5-Stripe-Backgrounds]] 	
+
 ##Widgets#
 -  [[Widgets  -  W1   -  Text Widget|Widgets---W1---Text-Widget]]  
 -  [[Widgets  -  W2   -  Pages Widget|Widgets---W2---Pages-Widget]]  
