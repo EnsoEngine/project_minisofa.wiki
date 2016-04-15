@@ -1,6 +1,6 @@
 Welcome to the project_minisofa wiki!
 
-- Widgets  -  W1   -  Text Widget
+-  [[Widgets  -  W1   -  Text Widget|widget-text]]  
 - Widgets  -  W2   -  Pages Widget
 - Widgets  -  W3   -  Meta Widget
 - Widgets  -  W4   -  Calendar Widget
