@@ -6,6 +6,7 @@ Welcome to the project_minisofa wiki!
 -  [[Global CSS  -  GS3  -  Basic Text Colors|Global-CSS-----GS3-----Basic-Text-Colors]] 
 -  [[Global CSS  -  GS4  -  Pulse|Global-CSS-GS4-Pulse]] 				
 -  [[Global CSS  -  GS5  -  Stripe Colors|Global-CSS-GS5-Stripe-Backgrounds]] 	
+-  [[Global CSS  -  GS6  -  Fixed Size Titles|Global-CSS--GS6--Fixed-Size-Titles]] 
 
 ##Widgets#
 -  [[Widgets  -  W1   -  Text Widget|Widgets---W1---Text-Widget]]  
@@ -19,4 +20,3 @@ Welcome to the project_minisofa wiki!
 -  [[Widgets  -  W9   -  Heading only widget|Widgets---W9---Heading-only-widget]]  
 -  [[Widgets  -  W10  -  RSS Widget|Widgets---W10---RSS-Widget]]  
 -  [[Widgets  -  W11  -  Category Widget|Widgets---W11---Category-Widgett]]  
-
